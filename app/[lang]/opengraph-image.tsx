@@ -3,7 +3,7 @@ import { i18n } from '../../i18n-config';
 import { getDictionary } from '../get-dictionary';
 import { site } from '../site';
 
-export const alt = `${site.firstName} ${site.lastName} · Senior Full-stack Engineer`;
+export const alt = `${site.firstName} ${site.lastName} · Senior Software Engineer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 

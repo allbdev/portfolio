@@ -1,6 +1,6 @@
 ---
 name: Vinícius Albuquerque — Portfolio
-description: A quiet engineer's console with one live signal, built to prove senior full-stack craft.
+description: A quiet engineer's console with one live signal, built to prove senior software engineering craft.
 colors:
   signal-mint: "#34d399"
   signal-mint-ink: "#071a10"

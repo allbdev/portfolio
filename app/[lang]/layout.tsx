@@ -8,9 +8,9 @@ import { site } from '../site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: `${site.firstName} ${site.lastName} · Senior Full-stack Engineer`,
+  title: `${site.firstName} ${site.lastName} · Senior Software Engineer`,
   description:
-    'Senior full-stack engineer with 6+ years shipping web and mobile products: React, Next.js and TypeScript on the front, Node.js, NestJS and Go on the back. Built a no-code analytics dashboard builder for enterprise datasets of 1M+ records and is the technical co-founder and only engineer of Path Trader, a SaaS with about 70 customers.',
+    'Senior software engineer with 6+ years shipping web and mobile products: React, Next.js and TypeScript on the front, Node.js, NestJS and Go on the back. Built a no-code analytics dashboard builder for enterprise datasets of 1M+ records and is the technical co-founder and only engineer of Path Trader, a SaaS with about 70 customers.',
   twitter: { card: 'summary_large_image' },
 };
 

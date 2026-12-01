@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Two audiences on the same visit, both hiring for remote **Senior Full-stack Engineer** roles (full-time or contract, with daily overlap across EST and CET hours):
+Two audiences on the same visit, both hiring for remote **Senior Software Engineer** roles (full-time or contract, with daily overlap across EST and CET hours):
 
 - **Recruiters and talent screeners.** They scan fast for title, stack, years, location and availability, and decide in under a minute whether to pass the profile on.
 - **Hiring managers and engineering leads.** They come in to judge seniority. They read the case studies, look at how hard problems were solved, and check that the site itself shows frontend craft.
@@ -17,7 +17,7 @@ Both groups need the screening facts visible right away and depth available for 
 
 ## Product Purpose
 
-The personal portfolio and interactive CV of Vinícius Albuquerque, a senior full-stack engineer based in Vila Velha, Brazil (UTC-3). It exists to get him interviews for remote senior full-stack roles. Success means a visitor leaves sure of his seniority and reaches out by email, LinkedIn, or after downloading the CV.
+The personal portfolio and interactive CV of Vinícius Albuquerque, a senior software engineer based in Vila Velha, Brazil (UTC-3). It exists to get him interviews for remote senior software engineering roles. Success means a visitor leaves sure of his seniority and reaches out by email, LinkedIn, or after downloading the CV.
 
 ## Positioning
 

@@ -8,10 +8,10 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Senior Full-stack Engineer",
-    "role": "Senior Full-stack Engineer",
+    "title": "Senior Software Engineer",
+    "role": "Senior Software Engineer",
     "intro": "I build products end to end, from the database to the UI, for teams and for the SaaS I co-founded.",
-    "subtitle": "I'm a senior full-stack engineer with 6+ years taking features from database to UI, across product companies and client projects. I build the React or Next.js frontend and the Node.js, NestJS or Go API behind it, and I've run CI/CD pipelines and app store releases.\n\nAt Bird I architected a no-code dashboard builder that handles enterprise datasets of 1M+ records. I'm also the technical co-founder and only engineer of Path Trader, a SaaS now serving about 70 customers.",
+    "subtitle": "I'm a senior software engineer with 6+ years taking features from database to UI, across product companies and client projects. I build the React or Next.js frontend and the Node.js, NestJS or Go API behind it, and I've run CI/CD pipelines and app store releases.\n\nAt Bird I architected a no-code dashboard builder that handles enterprise datasets of 1M+ records. I'm also the technical co-founder and only engineer of Path Trader, a SaaS now serving about 70 customers.",
     "cta": "See the work",
     "downloadCv": "Download CV",
     "stats": [
@@ -46,13 +46,13 @@
       "more": "more"
     },
     "tagline": "React and Next.js on the front, Node.js, NestJS and Go on the back, AI-first workflow.",
-    "hiring": "Hiring for a remote full-stack role?",
+    "hiring": "Hiring a remote senior software engineer?",
     "emailCta": "Email me"
   },
   "about": {
     "title": "About",
     "lead": [
-      "Senior full-stack engineer with 6+ years shipping production web and mobile apps, at product companies and at outsourcing firms building for clients. I work AI-first, with Claude and MCP wired into my daily tooling, and I care about keeping AI-written code safe to ship.",
+      "Senior software engineer with 6+ years shipping production web and mobile apps, at product companies and at outsourcing firms building for clients. I work AI-first, with Claude and MCP wired into my daily tooling, and I care about keeping AI-written code safe to ship.",
       "At Bird I architected a no-code dashboard builder on Malloy, SolidJS and Vega, used by enterprise customers on datasets of 1M+ records, and built the sales suite end to end, Go endpoints included. Before that, at MULTTI, I got a team that kept missing deadlines delivering on time again, mentored junior engineers and led React Native apps all the way to Google Play and the App Store.",
       "I'm the technical co-founder of Path Trader, a SaaS for Brazilian traders now serving about 70 customers. My partner brought the idea and runs marketing; I own the whole technology side as its only engineer."
     ],
@@ -64,7 +64,7 @@
       },
       {
         "label": "Looking for",
-        "value": "Senior full-stack roles"
+        "value": "Senior software engineer roles"
       },
       {
         "label": "Based in",
@@ -90,7 +90,7 @@
         {
           "cmd": "whoami",
           "out": [
-            "Vinícius Albuquerque · Senior Full-stack Engineer",
+            "Vinícius Albuquerque · Senior Software Engineer",
             "# 6+ years · React, TypeScript, Next.js, React Native, Node.js, Go"
           ]
         },
@@ -136,7 +136,7 @@
       "commands": {
         "whoami": [
           "Vinícius Albuquerque",
-          "Senior Full-stack Engineer · Vila Velha, Brazil"
+          "Senior Software Engineer · Vila Velha, Brazil"
         ],
         "about": [
           "6+ years shipping production web and mobile apps.",
@@ -148,7 +148,7 @@
         ],
         "status": [
           "● open to work",
-          "roles     senior full-stack engineer (also frontend or product engineer)",
+          "roles     senior software engineer (also full-stack, frontend or product engineer)",
           "setup     remote · full-time or contract",
           "timezone  UTC-3 (comfortable with UTC-5 to UTC-1 teams)"
         ],
@@ -1174,7 +1174,7 @@
     "head": {
       "branch": "HEAD -> open-to-work",
       "date": "Now",
-      "title": "Open to Senior Full-stack Engineer roles",
+      "title": "Open to Senior Software Engineer roles",
       "text": "Remote from Brazil (UTC-3), full-time or contract, with daily overlap across EST and CET hours."
     },
     "root": {
@@ -1220,7 +1220,7 @@
     "disclaimer": "AI answers can be wrong; the CV is the source of truth."
   },
   "contact": {
-    "title": "Hiring a senior full-stack engineer? Let's talk.",
+    "title": "Hiring a senior software engineer? Let's talk.",
     "location": "Vila Velha, BR · UTC-3 · Remote worldwide",
     "copyright": "© 2026 Vinícius Albuquerque",
     "hiring": "Remote from Brazil (UTC-3), full-time or contract, with daily overlap across EST and CET hours.",

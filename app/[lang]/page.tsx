@@ -6,7 +6,7 @@ import AppContent from '../components/AppContent';
 import { site } from '../site';
 
 const name = `${site.firstName} ${site.lastName}`;
-const title = `${name} · Senior Full-stack Engineer`;
+const title = `${name} · Senior Software Engineer`;
 
 export async function generateMetadata({
   params,
@@ -58,7 +58,7 @@ export default async function IndexPage({
     '@context': 'https://schema.org',
     '@type': 'Person',
     name,
-    jobTitle: 'Senior Full-stack Engineer',
+    jobTitle: 'Senior Software Engineer',
     url: `${site.url}/${lang}`,
     email: `mailto:${site.email}`,
     address: { '@type': 'PostalAddress', addressLocality: 'Vila Velha', addressCountry: 'BR' },

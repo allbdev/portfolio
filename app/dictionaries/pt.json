@@ -8,10 +8,10 @@
     "contact": "Contato"
   },
   "hero": {
-    "title": "Engenheiro Full-stack Sênior",
-    "role": "Eng. Full-stack Sênior",
+    "title": "Engenheiro de Software Sênior",
+    "role": "Eng. de Software Sênior",
     "intro": "Construo produtos de ponta a ponta, do banco de dados à interface, para times e para o SaaS que cofundei.",
-    "subtitle": "Sou engenheiro de software full stack sênior, com mais de 6 anos levando funcionalidades do banco de dados à interface, em empresas de produto e projetos para clientes. Construo o frontend em React ou Next.js e a API em Node.js, NestJS ou Go por trás dele, e já cuidei de pipelines de CI/CD e de publicações nas lojas de aplicativos.\n\nNa Bird, arquitetei um construtor de dashboards no-code que lida com bases corporativas de mais de 1 milhão de registros. Também sou cofundador técnico e único engenheiro do Path Trader, um SaaS que hoje atende cerca de 70 clientes.",
+    "subtitle": "Sou engenheiro de software sênior, com mais de 6 anos levando funcionalidades do banco de dados à interface, em empresas de produto e projetos para clientes. Construo o frontend em React ou Next.js e a API em Node.js, NestJS ou Go por trás dele, e já cuidei de pipelines de CI/CD e de publicações nas lojas de aplicativos.\n\nNa Bird, arquitetei um construtor de dashboards no-code que lida com bases corporativas de mais de 1 milhão de registros. Também sou cofundador técnico e único engenheiro do Path Trader, um SaaS que hoje atende cerca de 70 clientes.",
     "cta": "Ver projetos",
     "downloadCv": "Baixar currículo",
     "stats": [
@@ -46,13 +46,13 @@
       "more": "mais"
     },
     "tagline": "React e Next.js na frente, Node.js, NestJS e Go por trás, fluxo de trabalho AI-first.",
-    "hiring": "Contratando para uma vaga full-stack remota?",
+    "hiring": "Contratando um engenheiro de software sênior remoto?",
     "emailCta": "Me mande um e-mail"
   },
   "about": {
     "title": "Sobre",
     "lead": [
-      "Engenheiro full-stack sênior com mais de 6 anos entregando apps web e mobile em produção, em empresas de produto e em consultorias desenvolvendo para clientes. Trabalho AI-first, com Claude e MCP no meu dia a dia, e cuido para que o código escrito com IA seja seguro de colocar em produção.",
+      "Engenheiro de software sênior com mais de 6 anos entregando apps web e mobile em produção, em empresas de produto e em consultorias desenvolvendo para clientes. Trabalho AI-first, com Claude e MCP no meu dia a dia, e cuido para que o código escrito com IA seja seguro de colocar em produção.",
       "Na Bird, arquitetei um construtor de dashboards no-code com Malloy, SolidJS e Vega, usado por clientes corporativos em bases de mais de 1 milhão de registros, e construí a suíte de vendas de ponta a ponta, incluindo os endpoints em Go. Antes, na MULTTI, coloquei de volta nos prazos um time que vivia atrasando, fui mentor de engenheiros juniores e liderei apps React Native até a Google Play e a App Store.",
       "Sou cofundador técnico do Path Trader, um SaaS para traders brasileiros que hoje atende cerca de 70 clientes. Meu sócio trouxe a ideia e cuida do marketing; eu cuido de toda a tecnologia, como único engenheiro."
     ],
@@ -64,7 +64,7 @@
       },
       {
         "label": "Buscando",
-        "value": "Vagas full-stack sênior"
+        "value": "Vagas de engenheiro de software sênior"
       },
       {
         "label": "Localização",
@@ -90,7 +90,7 @@
         {
           "cmd": "whoami",
           "out": [
-            "Vinícius Albuquerque · Engenheiro Full-stack Sênior",
+            "Vinícius Albuquerque · Engenheiro de Software Sênior",
             "# 6+ anos · React, TypeScript, Next.js, React Native, Node.js, Go"
           ]
         },
@@ -136,7 +136,7 @@
       "commands": {
         "whoami": [
           "Vinícius Albuquerque",
-          "Engenheiro Full-stack Sênior · Vila Velha, Brasil"
+          "Engenheiro de Software Sênior · Vila Velha, Brasil"
         ],
         "about": [
           "6+ anos entregando apps web e mobile em produção.",
@@ -148,7 +148,7 @@
         ],
         "status": [
           "● disponível",
-          "vagas     engenheiro full-stack sênior (também frontend ou product engineer)",
+          "vagas     engenheiro de software sênior (também full-stack, frontend ou product engineer)",
           "formato   remoto · CLT ou PJ",
           "fuso      UTC-3 (confortável com times entre UTC-5 e UTC-1)"
         ],
@@ -1174,7 +1174,7 @@
     "head": {
       "branch": "HEAD -> open-to-work",
       "date": "Agora",
-      "title": "Aberto a vagas de Engenheiro Full-stack Sênior",
+      "title": "Aberto a vagas de Engenheiro de Software Sênior",
       "text": "Remoto do Brasil (UTC-3), CLT ou PJ, com sobreposição diária com horários de EST e CET."
     },
     "root": {
@@ -1220,7 +1220,7 @@
     "disclaimer": "Respostas de IA podem errar; o currículo é a fonte oficial."
   },
   "contact": {
-    "title": "Contratando um engenheiro full-stack sênior? Vamos conversar.",
+    "title": "Contratando um engenheiro de software sênior? Vamos conversar.",
     "location": "Vila Velha, BR · UTC-3 · Remoto",
     "copyright": "© 2026 Vinícius Albuquerque",
     "hiring": "Remoto do Brasil (UTC-3), CLT ou PJ, com sobreposição diária com horários de EST e CET.",
