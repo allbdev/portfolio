@@ -898,6 +898,52 @@
         "lab": true
       },
       {
+        "title": "Signal",
+        "slug": "signal",
+        "description": "My bilingual engineering blog: every piece is a numbered transmission (#001, #002…), either a post, a short note or a devlog in a build-diary series, in English and Brazilian Portuguese. Content is Markdown files validated by Zod at build time, so a missing translation, a wrong number or a dangling link fails the build. Next.js 16 prerenders everything with no CMS, database or backend: pages, share images, quote cards, RSS, a sitemap, JSON-LD and a Markdown twin of every page for AI agents.",
+        "summary": "My engineering blog in English and Portuguese: numbered posts, notes and devlogs from Markdown files the build validates. Fully static Next.js 16 with generated share images, RSS and Markdown twins for AI agents.",
+        "longDescription": "Signal is where I write about what I build: deep-dive posts, short notes and devlogs that follow a project in parts, like the Dig to Japan series. Every piece is a numbered transmission, and the number is the brand: it is the big mint headline on every page, the link between translations and part of the URL. Everything exists in English and Brazilian Portuguese, and the visitor is sent to their language from the Accept-Language header. There is no CMS, database or runtime backend: each transmission is a Markdown file per language, and Next.js 16 prerenders the whole site at build time. Frontmatter is parsed with a strict Zod schema, so an unknown field, a number that does not match the filename, a missing title or translation, an unknown series or a related link to a transmission that does not exist fails the build with a message that names the file. Markdown goes through a remark and rehype pipeline with Shiki for code blocks in the site's own theme, callouts, anchored headings and pull quotes, and raw HTML is never rendered. Sharing is built in: next/og renders a 1200×630 share image for every page, a square card for every note and for every pull quote, and each post has a ready-made LinkedIn version to copy. For readers and machines it serves an RSS feed per language, a dated sitemap with images, JSON-LD structured data on every page, llms.txt and llms-full.txt, and a Markdown twin of every page, at page.md or on Accept: text/markdown. Security headers are set and tested, and CI runs lint, type-check, 134 logic tests and the production build on every push before Vercel deploys it.",
+        "highlights": [
+          "Every piece is a numbered transmission (post, note or devlog in a series), in English and Brazilian Portuguese, linked by its number",
+          "Markdown files validated by a strict Zod schema at build time: a missing translation, a wrong number or a dangling link fails the build and names the file",
+          "Fully static Next.js 16 with no CMS, database or backend; remark, rehype and Shiki render the Markdown, and raw HTML is never rendered",
+          "Generated share images: a 1200×630 image per page, square cards for notes and pull quotes, and a copy-ready LinkedIn version of each post",
+          "Built for readers and AI agents: RSS per language, a dated sitemap, JSON-LD, llms.txt and a Markdown twin of every page",
+          "Security headers tested, and lint, type-check, 134 logic tests and the build in CI on every push"
+        ],
+        "screenshots": [
+          {
+            "src": "/projects/signal/signal-home.avif",
+            "alt": "Home page: the latest transmission as the hero, then the grid"
+          },
+          {
+            "src": "/projects/signal/signal-post.avif",
+            "alt": "A post: the number as the headline, then the title and cover"
+          },
+          {
+            "src": "/projects/signal/signal-devlogs.avif",
+            "alt": "Devlogs: a series and its parts on a timeline"
+          },
+          {
+            "src": "/projects/signal/signal-note.avif",
+            "alt": "A note with Copy for LinkedIn and Save as image"
+          }
+        ],
+        "liveUrl": "https://signal.vinicius-albuquerque.com.br",
+        "githubUrl": "https://github.com/allbdev/signal",
+        "techStack": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Zod",
+          "Shiki",
+          "Vitest",
+          "Vercel"
+        ],
+        "lab": true
+      },
+      {
         "title": "Dig to Japan with a Spoon",
         "slug": "dig-to-japan",
         "status": "In development",
@@ -1002,7 +1048,7 @@
     ],
     "lab": {
       "title": "Lab",
-      "text": "Side projects where I try things outside the day job: multiplayer, daily and 3D web games, a native Mac app, Steam games, personal finance, my own link page.",
+      "text": "Side projects where I try things outside the day job: multiplayer, daily and 3D web games, a native Mac app, Steam games, personal finance, my own link page and blog.",
       "featured": [
         "force-push",
         "cofre",
@@ -1010,7 +1056,7 @@
       ],
       "seeAll": "See all {n} Lab projects",
       "pageTitle": "Lab",
-      "pageText": "Everything I build outside the day job: multiplayer, daily and 3D web games, a native Mac app, Steam games, personal finance and my own link page.",
+      "pageText": "Everything I build outside the day job: multiplayer, daily and 3D web games, a native Mac app, Steam games, personal finance, my own link page and my blog.",
       "back": "BACK",
       "searchLabel": "Search the Lab",
       "searchPlaceholder": "Search by name, idea or technology…",
@@ -1020,7 +1066,7 @@
       "results": "{n} of {total} projects",
       "empty": "Nothing matches “{q}”.",
       "clear": "Clear search",
-      "metaDescription": "Side projects by Vinícius Albuquerque: web games, a native Mac app, personal finance and more, each with a case study.",
+      "metaDescription": "Side projects by Vinícius Albuquerque: web games, a native Mac app, personal finance, a blog and more, each with a case study.",
       "paletteHint": "all projects"
     }
   },

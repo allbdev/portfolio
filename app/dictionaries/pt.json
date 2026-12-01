@@ -898,6 +898,52 @@
         "lab": true
       },
       {
+        "title": "Signal",
+        "slug": "signal",
+        "description": "Meu blog de engenharia bilíngue: cada texto é uma transmissão numerada (#001, #002…), que pode ser um post, uma nota curta ou um devlog numa série de diário de desenvolvimento, em inglês e português. O conteúdo são arquivos Markdown validados com Zod no build, então uma tradução faltando, um número errado ou um link quebrado quebram o build. O Next.js 16 pré-renderiza tudo, sem CMS, banco de dados nem backend: páginas, imagens de compartilhamento, cards de citação, RSS, sitemap, JSON-LD e um gêmeo em Markdown de cada página para agentes de IA.",
+        "summary": "Meu blog de engenharia em inglês e português: posts, notas e devlogs numerados, a partir de arquivos Markdown que o build valida. Next.js 16 totalmente estático, com imagens de compartilhamento geradas, RSS e gêmeos em Markdown para agentes de IA.",
+        "longDescription": "Signal é onde escrevo sobre o que construo: posts aprofundados, notas curtas e devlogs que acompanham um projeto em partes, como a série do Cavar até o Japão. Cada texto é uma transmissão numerada, e o número é a marca: é o título grande em verde-menta em toda página, o elo entre as traduções e parte da URL. Tudo existe em inglês e em português, e o visitante cai no seu idioma pelo header Accept-Language. Não há CMS, banco de dados nem backend em execução: cada transmissão é um arquivo Markdown por idioma, e o Next.js 16 pré-renderiza o site inteiro no build. O frontmatter é lido com um schema Zod estrito, então um campo desconhecido, um número que não bate com o nome do arquivo, um título ou tradução faltando, uma série desconhecida ou um link relacionado para uma transmissão que não existe quebram o build com uma mensagem que aponta o arquivo. O Markdown passa por um pipeline remark e rehype com Shiki nos blocos de código, no tema do próprio site, callouts, títulos com âncora e citações em destaque, e HTML cru nunca é renderizado. O compartilhamento vem de fábrica: o next/og gera uma imagem de 1200×630 para cada página, um card quadrado para cada nota e para cada citação em destaque, e cada post tem uma versão pronta para copiar no LinkedIn. Para leitores e máquinas, o site serve um feed RSS por idioma, um sitemap com datas e imagens, dados estruturados JSON-LD em toda página, llms.txt e llms-full.txt, e um gêmeo em Markdown de cada página, em page.md ou com Accept: text/markdown. Os headers de segurança são definidos e testados, e o CI roda lint, checagem de tipos, 134 testes de lógica e o build de produção a cada push antes da Vercel publicar.",
+        "highlights": [
+          "Cada texto é uma transmissão numerada (post, nota ou devlog numa série), em inglês e português, ligada pelo seu número",
+          "Arquivos Markdown validados por um schema Zod estrito no build: uma tradução faltando, um número errado ou um link quebrado quebram o build e apontam o arquivo",
+          "Next.js 16 totalmente estático, sem CMS, banco de dados nem backend; remark, rehype e Shiki renderizam o Markdown, e HTML cru nunca é renderizado",
+          "Imagens de compartilhamento geradas: uma de 1200×630 por página, cards quadrados para notas e citações e uma versão de cada post pronta para o LinkedIn",
+          "Feito para leitores e agentes de IA: RSS por idioma, sitemap com datas, JSON-LD, llms.txt e um gêmeo em Markdown de cada página",
+          "Headers de segurança testados, e lint, checagem de tipos, 134 testes de lógica e o build no CI a cada push"
+        ],
+        "screenshots": [
+          {
+            "src": "/projects/signal/signal-home.avif",
+            "alt": "Página inicial: a transmissão mais recente em destaque, depois a grade"
+          },
+          {
+            "src": "/projects/signal/signal-post.avif",
+            "alt": "Um post: o número como título, depois o título e a capa"
+          },
+          {
+            "src": "/projects/signal/signal-devlogs.avif",
+            "alt": "Devlogs: uma série e suas partes numa linha do tempo"
+          },
+          {
+            "src": "/projects/signal/signal-note.avif",
+            "alt": "Uma nota com Copiar para o LinkedIn e Salvar como imagem"
+          }
+        ],
+        "liveUrl": "https://signal.vinicius-albuquerque.com.br",
+        "githubUrl": "https://github.com/allbdev/signal",
+        "techStack": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Zod",
+          "Shiki",
+          "Vitest",
+          "Vercel"
+        ],
+        "lab": true
+      },
+      {
         "title": "Cavar até o Japão com uma Colher",
         "slug": "dig-to-japan",
         "status": "Em desenvolvimento",
@@ -1002,7 +1048,7 @@
     ],
     "lab": {
       "title": "Lab",
-      "text": "Projetos paralelos onde testo coisas fora do trabalho: jogos web multiplayer, diários e em 3D, um app nativo para Mac, jogos para a Steam, finanças pessoais, minha própria página de links.",
+      "text": "Projetos paralelos onde testo coisas fora do trabalho: jogos web multiplayer, diários e em 3D, um app nativo para Mac, jogos para a Steam, finanças pessoais, minha própria página de links e meu blog.",
       "featured": [
         "force-push",
         "cofre",
@@ -1010,7 +1056,7 @@
       ],
       "seeAll": "Ver todos os {n} projetos do Lab",
       "pageTitle": "Lab",
-      "pageText": "Tudo que eu construo fora do trabalho: jogos web multiplayer, diários e em 3D, um app nativo para Mac, jogos para a Steam, finanças pessoais e minha própria página de links.",
+      "pageText": "Tudo que eu construo fora do trabalho: jogos web multiplayer, diários e em 3D, um app nativo para Mac, jogos para a Steam, finanças pessoais, minha própria página de links e meu blog.",
       "back": "VOLTAR",
       "searchLabel": "Buscar no Lab",
       "searchPlaceholder": "Busque por nome, ideia ou tecnologia…",
@@ -1020,7 +1066,7 @@
       "results": "{n} de {total} projetos",
       "empty": "Nada encontrado para “{q}”.",
       "clear": "Limpar busca",
-      "metaDescription": "Projetos paralelos de Vinícius Albuquerque: jogos web, um app nativo para Mac, finanças pessoais e mais, cada um com um estudo de caso.",
+      "metaDescription": "Projetos paralelos de Vinícius Albuquerque: jogos web, um app nativo para Mac, finanças pessoais, um blog e mais, cada um com um estudo de caso.",
       "paletteHint": "todos os projetos"
     }
   },
